@@ -28,6 +28,8 @@ def run_cli(raw_command: str | None = None) -> None:
         ('samples', 'ls'): 'flood.cli.samples_ls_command',
         ('version',): 'flood.cli.version_command',
         ('cd',): 'toolcli.command_utils.standard_subcommands.cd_command',
+        ('engine', 'bodies-range'): 'flood.cli.engine_bodies_range_command',
+        ('engine', 'method'): 'flood.cli.engine_method_command',
         ('update',): 'flood.cli.update_command',
     }
 
